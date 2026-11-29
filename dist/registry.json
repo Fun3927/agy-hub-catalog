@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T20:20:37.207Z",
-  "catalogVersion": "2026.11.28-d0754f0e",
+  "generatedAt": "2026-11-29T07:42:58.383Z",
+  "catalogVersion": "2026.11.29-d0754f0e",
   "sources": [
     {
       "id": "anthropics/skills",
@@ -36936,7 +36936,7 @@
       },
       "category": "git",
       "version": "v0.6.2",
-      "updatedAt": "2026-11-28T20:20:37.207Z",
+      "updatedAt": "2026-11-29T07:42:58.383Z",
       "license": "MIT",
       "transport": "stdio",
       "command": "npx",
@@ -36970,7 +36970,7 @@
       },
       "category": "browser",
       "version": "v0.0.20",
-      "updatedAt": "2026-11-28T20:20:37.207Z",
+      "updatedAt": "2026-11-29T07:42:58.383Z",
       "license": "Apache-2.0",
       "transport": "stdio",
       "command": "npx",
@@ -37000,7 +37000,7 @@
       },
       "category": "docs",
       "version": "v1.0.0",
-      "updatedAt": "2026-11-28T20:20:37.207Z",
+      "updatedAt": "2026-11-29T07:42:58.383Z",
       "license": "MIT",
       "transport": "http",
       "command": null,
