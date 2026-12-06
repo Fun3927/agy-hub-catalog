@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T20:42:23.032Z",
-  "catalogVersion": "2026.12.05-cd54805b",
+  "generatedAt": "2026-12-06T07:50:06.423Z",
+  "catalogVersion": "2026.12.06-9a8ae693",
   "sources": [
     {
       "id": "anthropics/skills",
@@ -15,8 +15,8 @@
       "id": "google-labs-code/stitch-skills",
       "repo": "google-labs-code/stitch-skills",
       "ref": "main",
-      "commit": "1554597",
-      "lastPushAt": "2026-12-04T09:33:25-08:00",
+      "commit": "7a82e1b",
+      "lastPushAt": "2026-12-05T12:55:05-08:00",
       "status": "active"
     },
     {
@@ -510,8 +510,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "env-secrets",
@@ -535,8 +535,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "fs-write",
@@ -559,8 +559,8 @@
         "en": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem)."
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network"
@@ -581,8 +581,8 @@
         "en": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "fs-write",
@@ -605,8 +605,8 @@
         "en": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices."
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network",
@@ -628,10 +628,12 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
-      "capabilities": [],
+      "capabilities": [
+        "network"
+      ],
       "installTarget": "gh:google-labs-code/stitch-skills@main#plugins/stitch-design/skills/code-to-design",
       "rawUrl": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/plugins/stitch-design/skills/code-to-design/SKILL.md",
       "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-design/skills/code-to-design/SKILL.md",
@@ -648,8 +650,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "fs-write",
@@ -672,8 +674,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "env-secrets",
@@ -696,8 +698,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network"
@@ -718,8 +720,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "env-secrets",
@@ -741,8 +743,8 @@
         "en": ">-"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "env-secrets",
@@ -765,8 +767,8 @@
         "en": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network"
@@ -787,8 +789,8 @@
         "en": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results."
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network"
@@ -809,8 +811,8 @@
         "en": "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [],
       "installTarget": "gh:google-labs-code/stitch-skills@main#plugins/stitch-utilities/skills/site-md",
@@ -829,8 +831,8 @@
         "en": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern"
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network"
@@ -851,8 +853,8 @@
         "en": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance."
       },
       "category": "ui",
-      "version": "0.0.0-1554597",
-      "updatedAt": "2026-12-04T09:33:25-08:00",
+      "version": "0.0.0-7a82e1b",
+      "updatedAt": "2026-12-05T12:55:05-08:00",
       "license": "Apache-2.0",
       "capabilities": [
         "network"
@@ -36949,7 +36951,7 @@
       },
       "category": "git",
       "version": "v0.6.2",
-      "updatedAt": "2026-12-05T20:42:23.032Z",
+      "updatedAt": "2026-12-06T07:50:06.423Z",
       "license": "MIT",
       "transport": "stdio",
       "command": "npx",
@@ -36983,7 +36985,7 @@
       },
       "category": "browser",
       "version": "v0.0.20",
-      "updatedAt": "2026-12-05T20:42:23.032Z",
+      "updatedAt": "2026-12-06T07:50:06.423Z",
       "license": "Apache-2.0",
       "transport": "stdio",
       "command": "npx",
@@ -37013,7 +37015,7 @@
       },
       "category": "docs",
       "version": "v1.0.0",
-      "updatedAt": "2026-12-05T20:42:23.032Z",
+      "updatedAt": "2026-12-06T07:50:06.423Z",
       "license": "MIT",
       "transport": "http",
       "command": null,
