@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T05:28:44.262Z",
-  "catalogVersion": "2026.12.19-2746342c",
+  "generatedAt": "2026-12-19T12:31:44.099Z",
+  "catalogVersion": "2026.12.19-72b4b198",
   "sources": [
     {
       "id": "anthropics/skills",
@@ -47,8 +47,8 @@
       "id": "mattpocock/skills",
       "repo": "mattpocock/skills",
       "ref": "main",
-      "commit": "349eb10",
-      "lastPushAt": "2026-12-18T14:01:09Z",
+      "commit": "6634aff",
+      "lastPushAt": "2026-12-19T08:54:59Z",
       "status": "active"
     },
     {
@@ -37265,7 +37265,7 @@
       },
       "category": "git",
       "version": "v0.6.2",
-      "updatedAt": "2026-12-19T05:28:44.262Z",
+      "updatedAt": "2026-12-19T12:31:44.099Z",
       "license": "MIT",
       "transport": "stdio",
       "command": "npx",
@@ -37299,7 +37299,7 @@
       },
       "category": "browser",
       "version": "v0.0.20",
-      "updatedAt": "2026-12-19T05:28:44.262Z",
+      "updatedAt": "2026-12-19T12:31:44.099Z",
       "license": "Apache-2.0",
       "transport": "stdio",
       "command": "npx",
@@ -37329,7 +37329,7 @@
       },
       "category": "docs",
       "version": "v1.0.0",
-      "updatedAt": "2026-12-19T05:28:44.262Z",
+      "updatedAt": "2026-12-19T12:31:44.099Z",
       "license": "MIT",
       "transport": "http",
       "command": null,
