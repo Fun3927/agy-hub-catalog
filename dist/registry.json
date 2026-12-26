@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T06:14:46.915Z",
+  "generatedAt": "2026-12-26T13:27:47.462Z",
   "catalogVersion": "2026.12.26-ef3252d8",
   "sources": [
     {
@@ -37491,7 +37491,7 @@
       },
       "category": "git",
       "version": "v0.6.2",
-      "updatedAt": "2026-12-26T06:14:46.915Z",
+      "updatedAt": "2026-12-26T13:27:47.462Z",
       "license": "MIT",
       "transport": "stdio",
       "command": "npx",
@@ -37525,7 +37525,7 @@
       },
       "category": "browser",
       "version": "v0.0.20",
-      "updatedAt": "2026-12-26T06:14:46.915Z",
+      "updatedAt": "2026-12-26T13:27:47.462Z",
       "license": "Apache-2.0",
       "transport": "stdio",
       "command": "npx",
@@ -37555,7 +37555,7 @@
       },
       "category": "docs",
       "version": "v1.0.0",
-      "updatedAt": "2026-12-26T06:14:46.915Z",
+      "updatedAt": "2026-12-26T13:27:47.462Z",
       "license": "MIT",
       "transport": "http",
       "command": null,
